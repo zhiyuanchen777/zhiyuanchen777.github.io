@@ -32,8 +32,8 @@ export type Publication = {
   videoSourceFigureSeconds?: number;
   imageAlt?: string;
   mediaAspect?: "wide";
-  // by cgpt: Use false when an overlaid label would obscure a scientific figure.
-  mediaLabel?: string | false;
+  // by cgpt: Specify one or more overlay lines, or use false to hide the label.
+  mediaLabel?: string | string[] | false;
   // by cgpt: Reserve label space above dense figures or align to the upper edge.
   mediaLabelPosition?: "top-edge" | "above";
   summary?: string;
@@ -211,13 +211,13 @@ export const publications: Publication[] = [
     ],
   },
   {
-    // by cgpt: Merge the AAAI submission and Xiaomi report as one UCAG-P work.
+    // by cgpt: Show the accepted AAAI paper and Xiaomi report as one UCAG-P work.
     // by cgpt: Identify the public report's team and the author's co-author role.
     title:
       "One Policy, Many Embodiments: Unified Camera-Centric Action Geometry Pre-training for Heterogeneous Embodied Manipulation",
     authors: "Xiaomi team · Zhiyuan Chen (co-author)",
     authorsHtml: "Xiaomi team · <strong><u>Zhiyuan Chen</u></strong> (co-author)",
-    venue: "AAAI 2027 (Under Review)",
+    venue: "AAAI 2027 (Accepted)",
     year: "2026",
     versionNote: "2026 · Xiaomi Technical Report (public version)",
     // by cgpt: Pixel-exact lossless animation and full-resolution first-frame cover.
@@ -226,7 +226,7 @@ export const publications: Publication[] = [
     imageAlt:
       "UCAG-P human-to-robot transfer: a human demonstrates bread pickup, followed by the robot performing the task",
     mediaAspect: "wide",
-    mediaLabel: "Xiaomi Technical Report 2026",
+    mediaLabel: ["AAAI 2027", "Xiaomi Technical Report 2026"],
     summary:
       "A camera-centric action representation unifies robot and human demonstrations to train a shared manipulation policy across heterogeneous embodiments.",
     links: [

@@ -12,6 +12,8 @@ interface Props {
 const { publication } = Astro.props;
 // by cgpt: Undefined positions keep the CoRL-style label overlay on the media frame.
 const mediaLabelPosition = publication.mediaLabelPosition;
+// by cgpt: Keep explicit line breaks for works with two venue labels.
+const mediaLabel = publication.mediaLabel ?? `${publication.venue} ${publication.year}`;
 ---
 
 <article
@@ -111,15 +113,17 @@ const mediaLabelPosition = publication.mediaLabelPosition;
       )
     }
     {
-      (publication.image || publication.video) && publication.mediaLabel !== false && (
+      (publication.image || publication.video) && mediaLabel !== false && (
         <span class:list={[
           "publication-media-label",
           (mediaLabelPosition === "top-edge" || mediaLabelPosition === "above") && "publication-media-label-top-edge",
         ]}>
-          <OrganizationText
-            text={publication.mediaLabel ?? `${publication.venue} ${publication.year}`}
-            size={12}
-          />
+          {Array.isArray(mediaLabel) ? mediaLabel.map((line, index) => (
+            <Fragment>
+              {index > 0 && <br />}
+              <OrganizationText text={line} size={12} />
+            </Fragment>
+          )) : <OrganizationText text={mediaLabel} size={12} />}
         </span>
       )
     }
@@ -135,7 +139,7 @@ const mediaLabelPosition = publication.mediaLabelPosition;
         <span class="publication-venue-badge">{publication.venueBadge}</span>
       )}
     </p>
-    <!-- by cgpt: Distinguish the public report from its conference submission. -->
+    <!-- by cgpt: Distinguish the public report from its conference version. -->
     {publication.versionNote && (
       <p class="publication-meta publication-version">
         <span><OrganizationText text={publication.versionNote} size={14} /></span>
