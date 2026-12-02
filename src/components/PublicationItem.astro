@@ -129,6 +129,12 @@ const mediaLabel = publication.mediaLabel ?? `${publication.venue} ${publication
     }
   </div>
   <div class="publication-body">
+    <!-- by cgpt: List the public report before its conference version. -->
+    {publication.versionNote && (
+      <p class="publication-meta publication-version">
+        <span><OrganizationText text={publication.versionNote} size={14} /></span>
+      </p>
+    )}
     <!-- by cgpt: Venue classifications follow the author's requested labels. -->
     <p class="publication-meta">
       <span><OrganizationText text={`${publication.year} · ${publication.venue}`} size={14} /></span>
@@ -139,12 +145,6 @@ const mediaLabel = publication.mediaLabel ?? `${publication.venue} ${publication
         <span class="publication-venue-badge">{publication.venueBadge}</span>
       )}
     </p>
-    <!-- by cgpt: Distinguish the public report from its conference version. -->
-    {publication.versionNote && (
-      <p class="publication-meta publication-version">
-        <span><OrganizationText text={publication.versionNote} size={14} /></span>
-      </p>
-    )}
     <h3><InlineTextByCgpt text={publication.title} /></h3>
     {publication.authorsHtml ? (
       <p class="publication-authors"><InlineTextByCgpt text={publication.authorsHtml} html names /></p>

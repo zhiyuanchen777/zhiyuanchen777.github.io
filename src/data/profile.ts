@@ -219,6 +219,7 @@ export const publications: Publication[] = [
     authorsHtml: "Xiaomi team · <strong><u>Zhiyuan Chen</u></strong> (co-author)",
     venue: "AAAI 2027 (Accepted)",
     year: "2026",
+    venueBadge: "Top Conference",
     versionNote: "2026 · Xiaomi Technical Report (public version)",
     // by cgpt: Pixel-exact lossless animation and full-resolution first-frame cover.
     image: "/videos/ucag-p/ucag-p-human-to-robot-2x-lossless-by-cgpt.webp",
@@ -226,7 +227,7 @@ export const publications: Publication[] = [
     imageAlt:
       "UCAG-P human-to-robot transfer: a human demonstrates bread pickup, followed by the robot performing the task",
     mediaAspect: "wide",
-    mediaLabel: ["AAAI 2027", "Xiaomi Technical Report 2026"],
+    mediaLabel: ["Xiaomi Technical Report 2026", "AAAI 2027"],
     summary:
       "A camera-centric action representation unifies robot and human demonstrations to train a shared manipulation policy across heterogeneous embodiments.",
     links: [
@@ -236,10 +237,10 @@ export const publications: Publication[] = [
     ],
   },
   {
-    // by cgpt: Accepted to MobiCom 2027 in November 2026; show the first five authors in order.
+    // by cgpt: Accepted to MobiCom 2027 in November 2026; list all authors in order.
     title: "ALTER: Keeping Vision-Language-Action Control in Step with Real-World Dynamics",
-    authors: "Yizhe Zhao, Ruichun Ma, Xiaoyu Sun, Liang Hu, Zhiyuan Chen, et al.",
-    authorsHtml: "Yizhe Zhao, Ruichun Ma, Xiaoyu Sun, Liang Hu, <strong><u>Zhiyuan Chen</u></strong>, et al.",
+    authors: "Yizhe Zhao, Ruichun Ma, Xiaoyu Sun, Liang Hu, Zhiyuan Chen, Yitong Zhou, Longlong Wang, Cai Liang, Sijing Duan, Hao Pan, Yongjian Fu, Ju Ren",
+    authorsHtml: "Yizhe Zhao, Ruichun Ma, Xiaoyu Sun, Liang Hu, <strong><u>Zhiyuan Chen</u></strong>, Yitong Zhou, Longlong Wang, Cai Liang, Sijing Duan, Hao Pan, Yongjian Fu, Ju Ren",
     venue: "MobiCom 2027 (Accepted)",
     year: "2026",
     venueBadge: "Top Conference",
