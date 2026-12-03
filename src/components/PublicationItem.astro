@@ -151,9 +151,6 @@ const mediaLabel = publication.mediaLabel ?? `${publication.venue} ${publication
     ) : (
       <p class="publication-authors"><InlineTextByCgpt text={publication.authors} names /></p>
     )}
-    {publication.correspondingAuthorNote && (
-      <p class="publication-corresponding"><InlineTextByCgpt text={publication.correspondingAuthorNote} /></p>
-    )}
     <!-- by cgpt: Match the reference's paired resource links below the authors. -->
     {
       publication.links && publication.links.length > 0 && (

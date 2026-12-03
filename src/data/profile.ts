@@ -12,7 +12,6 @@ export type Publication = {
   authorsHtml?: string;
   // by cgpt: Preserve a longer public-version author list when a merged card shows a shorter submission list.
   fullReportAuthors?: string;
-  correspondingAuthorNote?: string;
   venue: string;
   year: string;
   // by cgpt: Identify a public report alongside a conference submission of the same work.
@@ -137,8 +136,7 @@ export const publications: Publication[] = [
     title: "PACE: Temporal-Role Tactile Conditioning for Chunk-Based Insertion Policies",
     authors: "Zhiyuan Chen, Shixiong Xu, Shuai Chen, Yangwei You",
     authorsHtml:
-      "<strong><u>Zhiyuan Chen</u></strong><sup>*</sup>, Shixiong Xu, Shuai Chen, Yangwei You",
-    correspondingAuthorNote: "* Corresponding Author",
+      "<strong><u>Zhiyuan Chen</u></strong>, Shixiong Xu, Shuai Chen, Yangwei You",
     // by cgpt: Include the requested Top 1% label in the venue and media overlay.
     venue: "CoRL 2026 (Oral · Top 1%)",
     year: "2026",
@@ -165,12 +163,11 @@ export const publications: Publication[] = [
     ],
   },
   {
-    // by cgpt: RAL submission; keep the public author line concise and identify the corresponding author.
+    // by cgpt: RAL submission; keep the public author line concise.
     id: "publication-foretac",
     title: "ForeTac: Predictive Contact Guidance for Generative Robot Policies",
     authors: "Zhiyuan Chen, et al.",
-    authorsHtml: "<strong><u>Zhiyuan Chen</u></strong><sup>*</sup>, et al.",
-    correspondingAuthorNote: "* Corresponding Author",
+    authorsHtml: "<strong><u>Zhiyuan Chen</u></strong>, et al.",
     venue: "IEEE Robotics and Automation Letters (Under Review)",
     year: "2026",
     // by cgpt: Preserve the requested source slices: 0–3 s followed by 12–25 s.
@@ -220,7 +217,7 @@ export const publications: Publication[] = [
     venue: "AAAI 2027 (Accepted)",
     year: "2026",
     venueBadge: "Top Conference",
-    versionNote: "2026 · Xiaomi Technical Report (public version)",
+    versionNote: "2026 · Xiaomi Technical Report",
     // by cgpt: Pixel-exact lossless animation and full-resolution first-frame cover.
     image: "/videos/ucag-p/ucag-p-human-to-robot-2x-lossless-by-cgpt.webp",
     imagePoster: "/videos/ucag-p/ucag-p-human-to-robot-2x-poster-lossless-by-cgpt.webp",

@@ -590,13 +590,6 @@ h3 {
   font-size: 1rem;
 }
 
-.publication-corresponding {
-  margin-top: -3px;
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-style: italic;
-}
-
 /* by cgpt: Paired blue resource links follow the live reference homepage. */
 .publication-links {
   display: flex;
